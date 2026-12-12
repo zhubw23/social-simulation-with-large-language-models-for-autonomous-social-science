@@ -1,5 +1,11 @@
 # Social simulation with large language models for autonomous social science
 
+## Authors
+
+Bowen Zhu, Yikai Xu, Hexi Wang, Yujia Zhou, Qingyao Ai, and Yiqun Liu.
+
+Bowen Zhu and Yikai Xu contributed equally to this work. Yujia Zhou, Qingyao Ai, and Yiqun Liu are the corresponding authors.
+
 ## Data availability
 
 This repository contains the search strategies, record identifiers, screening decisions, exclusion categories and publication classifications used to construct Table 1 and Figure 2. It includes the authors’ screening scripts, the original prompt, a coding form, the source of Table 1 and code to verify the counts and redraw Figure 2.
