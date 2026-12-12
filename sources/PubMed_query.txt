@@ -1,0 +1,16 @@
+PubMed
+Search date and local time (UTC+8)
+2025-10-23  19:51
+
+Title/Abstract [tiab] for all search terms. This field includes author keywords. Publication dates from 30 November 2022 through 1 October 2025. No full-text availability filter.
+
+Author-supplied Boolean terms
+("Large Language Model*" OR LLM OR "Generative AI" OR "AI agent*" OR ChatGPT OR GPT)
+AND ("human behavior*" OR "human behaviour*" OR "social experiment*" OR "behavioral experiment*" OR "behavioural experiment*" OR "decision-making" OR "economic game*" OR survey* OR dialogue*)
+AND (simulat* OR replicat* OR substitut* OR proxy OR replac* OR align* OR equivalen* OR "behavior model*" OR "behaviour model*" OR "virtual agent*")
+
+Field-qualified search query
+("Large Language Model*"[tiab] OR LLM[tiab] OR "Generative AI"[tiab] OR "AI agent*"[tiab] OR ChatGPT[tiab] OR GPT[tiab])
+AND ("human behavior*"[tiab] OR "human behaviour*"[tiab] OR "social experiment*"[tiab] OR "behavioral experiment*"[tiab] OR "behavioural experiment*"[tiab] OR "decision-making"[tiab] OR "economic game*"[tiab] OR survey*[tiab] OR dialogue*[tiab])
+AND (simulat*[tiab] OR replicat*[tiab] OR substitut*[tiab] OR proxy[tiab] OR replac*[tiab] OR align*[tiab] OR equivalen*[tiab] OR "behavior model*"[tiab] OR "behaviour model*"[tiab] OR "virtual agent*"[tiab])
+AND ("2022/11/30"[dp] : "2025/10/01"[dp])

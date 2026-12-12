@@ -1,0 +1,136 @@
+screening_row,title,doi,domain,in_table1,research_direction,table1_row,citation_key,stage
+1547,A Cross-Cultural Comparison of LLM-based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies,,Political Science,Yes,Public opinion and polling simulation,25,qi2025deepseek,Original classification
+102,Adaptive political surveys and GPT-5: Tackling the cold start problem with simulated user interactions,,Political Science,Yes,Public opinion and polling simulation,25,bachmann2025adaptive,Original classification
+333,Algorithmic Prompt Generation for Diverse Human-like Teaming and Communication with Large Language Models,,Computer Science,No,,,,Original classification
+359,"Aligning to adults is easy, aligning to children is hard: A study of linguistic alignment in dialogue systems",,Linguistics,No,,,,Original classification
+2474,An Experimental Study of Competitive Market Behavior Through LLMs,,Economics,Yes,Market and consumer behavior simulation,19,jia2024experimental,Original classification
+407,Apathetic or Empathetic? Evaluating LLMs’ Emotional Alignments with Humans,,Psychology,Yes,"Perception, emotion and spatial cognition",1,huang2024apathetic,Original classification
+465,Approximating Human Strategic Reasoning with LLM-Enhanced Recursive Reasoners Leveraging Multi-agent Hypergames,,Economics,Yes,Strategic games and bargaining,20,trencsenyi2025approximating,Original classification
+472,Architectural Ambiance: ChatGPT Versus Human Perception,10.3390/electronics14112184,Architecture,No,,,,Original classification
+476,Are Large Language Models Chameleons?,,Sociology,Yes,Survey response simulation and public opinion,13,mingmeng2024large,Original classification
+477,Are Large Language Models Consistent over Value-laden Questions?,,Psychology,Yes,"Values, attitudes and belief alignment",2,moore2024large,Original classification
+479,Are Large Language Models More Empathetic than Humans?,,Computer Science,No,,,,Original classification
+483,Are LLMs complicated ethical dilemma analyzers?,,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,Du2025AreLC,Original classification
+485,Are Social Sentiments Inherent in LLMs? An Empirical Study on Extraction of Inter-demographic Sentiments,,Sociology,Yes,Cultural values and demographic bias,14,tanaka2024social,Original classification
+630,Assessing Collective Reasoning in Multi-Agent LLMs via Hidden Profile Tasks,,Psychology,Yes,Social cognition and multi-agent interaction,3,li2025assessing,Original classification
+783,Bayesian statistical modeling with predictors from LLMs,,Psychology,Yes,Cognitive reasoning and decision-making,4,franke2024bayesian,Original classification
+796,Benchmarking llms for political science: A united nations perspective,,Political Science,Yes,International relations and security simulation,26,liang2025benchmarking,Original classification
+803,Better aligned with survey respondents or training data? unveiling political leanings of llms on us supreme court cases,,Political Science,Yes,"Ideology, stereotypes and partisan perception",27,xu2025better,Original classification
+813,Beyond demographics: Aligning role-playing LLM-based agents using human belief networks,10.18653/v1/2024.findings-emnlp.819,Psychology,Yes,Population/persona simulation and survey substitution,5,chuang2024beyond,Original classification
+849,Beyond WEIRD: Can synthetic survey participants substitute for humans in global policy research?,10.1177/23794607241311793,Psychology,Yes,Population/persona simulation and survey substitution,5,shrestha2024beyond,Original classification
+892,Bot Wars Evolved: Orchestrating Competing LLMs in a Counterstrike Against Phone Scams,10.1007/978-981-96-8298-0_27,Management,Yes,Simulated phone scam-baiting dialogues,31,basta2025bot,Original classification
+971,Can AI language models replace human participants?,10.1016/j.tics.2023.04.008,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,dillion2023can,Original classification
+1021,Can large language model agents simulate human trust behavior?,,Psychology,Yes,Social cognition and multi-agent interaction,3,xie2402can,Original classification
+1025,Can Large Language Models Capture Public Opinion about Global Warming? An Empirical Assessment of Algorithmic Fidelity and Bias,,Political Psychology,No,,,,Original classification
+1041,CAN MACHINES THINK LIKE HUMANS? A BEHAVIORAL EVALUATION OF LLM-AGENTS IN DICTATOR GAMES,,Sociology,Yes,Prosocial behavior and social games,15,ma2024can,Original classification
+1249,"A Challenging, Dynamic, Complementary, Multilingual Benchmark and Underlying Flexible Framework for LLMs as Multi-Action Agents",,Computer Science,No,,,,Original classification
+1289,CogBench: a large language model walks into a psychology lab,,Psychology,Yes,Cognitive reasoning and decision-making,4,coda2024cogbench,Original classification
+1356,Comparing AI and human decision-making mechanisms in daily collaborative experiments,10.1016/j.isci.2025.112711,Transportation,No,,,,Original classification
+1361,Comparing ChatGPT with human perceptions of illusory faces,10.1080/13506285.2025.2529875,Psychology,Yes,"Perception, emotion and spatial cognition",1,kramer2025comparing,Original classification
+1366,Comparing Exploration–Exploitation Strategies of LLMs and Humans: Insights from Standard Multi-armed Bandit Experiments,,Psychology,Yes,Cognitive reasoning and decision-making,4,zhang2025comparing,Original classification
+1374,Comparing Perceptual Judgments in Large Multimodal Models and Humans,10.3758/s13428-025-02728-w,Psychology,Yes,"Perception, emotion and spatial cognition",1,dickson2024comparing,Original classification
+1565,Cultural Bias and Cultural Alignment of Large Language Models,10.1093/pnasnexus/pgae346,Sociology,Yes,Cultural values and demographic bias,14,tao2024cultural,Original classification
+1643,Decision-Making Behavior Evaluation Framework for LLMs under Uncertain Context,,Economics,Yes,"Risk, choice and behavioral economics",21,jia2024decision,Original classification
+1685,Demonstrations of the Potential of AI-based Political Issue Polling,,Political Science,Yes,Public opinion and polling simulation,25,sanders2023demonstrations,Original classification
+1715,Designing AI-Agents with Personalities: A Psychometric Approach,,Psychology,Yes,Personality and individual differences,6,huang2025designing,Original classification
+1844,Diminished Diversity-of-Thought in a Standard Large Language Model,10.3758/s13428-023-02307-x,Psychology,Yes,Population/persona simulation and survey substitution,5,park2024diminished,Original classification
+1866,Distributive Fairness in Large Language Models: Evaluating Alignment with Human Values,,Economics,Yes,"Fairness, cooperation and social preferences",22,hosseini2025distributive,Original classification
+1882, Do Large Language Models Reason Causally Like Us? Even Better? ,,Psychology,Yes,Cognitive reasoning and decision-making,4,dettki2025large,Original classification
+1885,Do LLM Personas Dream of Bull Markets? Comparing Human and AI Investment Strategies Through the Lens of the Five-Factor Model,,Economics,Yes,Investment and financial decision-making,23,borman2024llm,Original classification
+1888,DO LLMS HAVE CONSISTENT VALUES?,,Psychology,Yes,"Values, attitudes and belief alignment",2,rozen2024llms,Original classification
+1896,Does GPT-4 surpass human performance in linguistic pragmatics?,10.1057/s41599-025-04912-x,Linguistics,No,,,,Original classification
+2001,Effects of Language- and Culture-Specific Prompting on ChatGPT,10.1109/FLLM63129.2024.10852463,AI Ethics,Yes,Cultural and normative value alignment,8,tuna2024effects,Original classification
+2027,Embedded values-like shape ethical reasoning of large language models on primary care ethical dilemmas,10.1016/j.heliyon.2024.e38056,AI Ethics,Yes,Healthcare and clinical ethical decisions,9,hadar2024embedded,Original classification
+2065,Empirically evaluating commonsense intelligence in large language models with large-scale human judgments,,Sociology,Yes,Commonsense and social knowledge,16,nguyen2025empirically,Original classification
+2205,Enhancing Task-Oriented Dialogue Systems through Synchronous Multi-Party Interaction and Multi-Group Virtual Simulation,10.3390/info15090580,Human-Computer Interaction,No,,,,Original classification
+2325,Evaluating Large Language Models as Generative User Simulators for Conversational Recommendation,10.18653/v1/2024.naacl-long.83,Human-Computer Interaction,No,,,,Original classification
+2342,Evaluating Local and Cloud-Based Large Language Models for Simulating Consumer Choices in Energy Stated Preference Surveys,,Economics,Yes,Market and consumer behavior simulation,19,wang2025evaluating,Original classification
+2355,Evaluating the ability of large language models to emulate personality,10.1038/s41598-024-84109-5,Psychology,Yes,Personality and individual differences,6,wang2025evaluatingPersonality,Original classification
+2356,Evaluating the ability of large Language models to predict human social decisions,10.1038/s41598-025-17188-7,Sociology,Yes,Prosocial behavior and social games,15,xiao2025evaluating,Original classification
+2371,Evaluating the Bias in LLMs for Surveying Opinion and Decision Making in Healthcare,,AI Ethics,Yes,Healthcare and clinical ethical decisions,9,khaokaew2025evaluating,Original classification
+2382,Evaluating the Efficacy of LLMs to Emulate Realistic Human Personalities,10.1609/aiide.v20i1.31867,Psychology,Yes,Personality and individual differences,6,klinkert2024evaluating,Original classification
+2445,Evidence of conceptual mastery in the application of rules by Large Language Models,,Psychology,Yes,Cognitive reasoning and decision-making,4,nunes2025evidence,Original classification
+2462,Examining the Alignment of Large Language Models through Representative Heuristics: The Case of Political Stereotypes,,Political Science,Yes,"Ideology, stereotypes and partisan perception",27,jeoung2025examining,Original classification
+2464,Examining the Feasibility of Large Language Models as Survey Respondents,10.1109/BigData62323.2024.10825497,AI Ethics,Yes,Survey/respondent simulation and opinion bias,10,kitadai2024examining,Original classification
+2544,Exploring Cultural Variations in Moral Judgments with Large Language Models,,AI Ethics,Yes,Cultural and normative value alignment,8,mohammadi2025exploring,Original classification
+2578,Exploring Persona-Dependent LLM Alignment for the Moral Machine Experiment,,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,kim2025exploring,Original classification
+2625,Exploring the potential and limitations of large language models as virtual respondents for social science research,10.17356/ieejsp.v10i4.1326,Political Science,Yes,Public opinion and polling simulation,25,rakovics2024exploring,Original classification
+2708,Fine-Tuning Language Models for Ethical Ambiguity: A Comparative Study of Alignment with Human Responses,,AI Ethics,Yes,Alignment interventions and model adaptation,11,senthilkumar2024fine,Original classification
+2769,Free Lunch for User Experience: Crowdsourcing Agents for Scalable User Studies,,Human-Computer Interaction,No,,,,Original classification
+2828,From Synthetic to Human: The Gap Between AI-Predicted and Actual Pro-Environmental Behavior Change After Chatbot Persuasion,10.1145/3719160.3736610,Human-Computer Interaction,No,,,,Original classification
+2838,Determining the Validity of Large Language Models for Automated Perceptual Analysis,10.1287/mksc.2023.0454,Economics,Yes,Market research and perception analysis,24,li2024frontiers,Original classification
+2863,Game-theory behaviour of large language models: The case of Keynesian beauty contests,10.18559/ebr.2025.2.2182,Economics,Yes,Strategic games and bargaining,20,lu2025game,Original classification
+3244,Human Misperception of Generative-AI Alignment: A Laboratory Experiment,,Economics,Yes,"Risk, choice and behavioral economics",21,he2025human,Original classification
+3247,Human vs. Machine: Behavioral Differences between Expert Humans and Language Models in Wargame Simulations,,Political Science,Yes,International relations and security simulation,26,lamparth2024human,Original classification
+3319,Identifying depression and its determinants upon initiating treatment: ChatGPT versus primary care physicians,10.1136/fmch-2023-002391,Medicine,No,,,,Original classification
+3378,Impersonating the Crowd: Evaluating LLMs' Ability to Replicate Human Judgment in Misinformation Assessment,10.1145/3731120.3744581,Medicine,No,,,,Original classification
+3768,A large language model-based agent for wayfinding: simulation of spatial perception and memory,10.1080/15230406.2024.2405596,Psychology,Yes,"Perception, emotion and spatial cognition",1,dang2025large,Original classification
+3013,Generative artificial intelligence perspectives on typical landscape types: Can ChatGPT compete with human insight?,10.1016/j.landurbplan.2025.105479,Psychology,Yes,"Perception, emotion and spatial cognition",1,LIU2025105479,Original classification
+3058,Giving AI Personalities Leads to More Human-Like Reasoning,,AI Ethics,Yes,Alignment interventions and model adaptation,11,nighojkar2025giving,Original classification
+3073,"The Good, the Bad, and the Hulk-like GPT: Analyzing Emotional Decisions of Large Language Models in Cooperation and Bargaining Games",,Economics,Yes,Strategic games and bargaining,20,mozikov2024good,Original classification
+3164,Helmsman of the Masses? Evaluate the Opinion Leadership of Large Language Models in the Werewolf Game,,Sociology,Yes,Multi-agent social reasoning and group dynamics,17,du2024helmsman,Original classification
+3176,Hierarchical Organization Simulacra in the Investment Sector,,Economics,Yes,Investment and financial decision-making,23,chen2024hierarchical,Original classification
+3180,Higher-Order Binding of Language Model Virtual Personas: a Study on Approximating Political Partisan Misperceptions,,Political Science,Yes,"Ideology, stereotypes and partisan perception",27,kang2025higher,Original classification
+3210,How Inclusively do LMs Perceive Social and Moral Norms?,,AI Ethics,Yes,Cultural and normative value alignment,8,galarnyk2025inclusively,Original classification
+3216,How much of a pluralist is ChatGPT? A comparative study of value pluralism in generative AI chatbots,10.1007/s00146-025-02450-3,Psychology,Yes,"Values, attitudes and belief alignment",2,novis2025much,Original classification
+3788,Large Language Models and the Wisdom of Small Crowds,10.1162/opmi_a_00144,Psychology,Yes,Population/persona simulation and survey substitution,5,trott2024large,Original classification
+3806,Large Language Models Assume People are More Rational than We Really are,,Psychology,Yes,Cognitive reasoning and decision-making,4,liu2024large,Original classification
+3811,Large language models can outperform humans in social situational judgments,10.1038/s41598-024-79048-0,Sociology,Yes,Social perception and social cognition,18,mittelstadt2024large,Original classification
+4021,LLM Agents Are Hypersensitive to Nudges,,Psychology,Yes,Cognitive reasoning and decision-making,4,cherep2025llm,Original classification
+4022,LLM Agents Display Human Biases but Exhibit Distinct Learning Patterns,,AI Ethics,Yes,Bias and fairness in behavioral decisions,12,horowitz2025llm,Original classification
+4039,LLM Generated Persona is a Promise with a Catch,,Political Science,Yes,Political persona and demographic simulation,28,li2025llm,Original classification
+4044,LLM Voting: Human Choices and AI Collective Decision Making ,,Political Science,Yes,Voting and collective decision-making,29,yang2024llm,Original classification
+4128,Long-Horizon Dialogue Understanding for Role Identification in the Game of Avalon with Large Language Models,,Psychology,Yes,Social cognition and multi-agent interaction,3,stepputtis2023long,Original classification
+4147,Machine Bias. How Do Generative Language Models Answer Opinion Polls?,10.1177/00491241251330582,AI Ethics,Yes,Survey/respondent simulation and opinion bias,10,boelaert2025machine,Original classification
+4195,Market research and knowledge using Generative AI: the power of Large Language Models,10.1016/j.jik.2025.100796,Economics,Yes,Market research and perception analysis,24,estevez2025market,Original classification
+4197,MARPLE: A Benchmark for Long-Horizon Inference,,Psychology,Yes,Cognitive reasoning and decision-making,4,jin2024marple,Original classification
+4201,Matching GPT-simulated Populations with Real Ones in Psychological Studies - The Case of the EPQR-A Personality Test,10.1145/3712301,Psychology,Yes,Personality and individual differences,6,ferreira2025matching,Original classification
+4265,MetaMind: Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems,,Sociology,Yes,Social perception and social cognition,18,zhang2025metamind,Original classification
+4349,MiniFed : Integrating LLM-based Agentic-Workflow for Simulating FOMC Meeting,,Political Science,Yes,Policy and institutional process simulation,30,seok2024minifed,Original classification
+4412,The Moral Alignment of Large Language Models,,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,dillion2025moral,Original classification
+4414,The moral machine experiment on large language models,10.1098/rsos.231393,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,takemoto2024moral,Original classification
+4480,Multilingual Trolley Problems for Language Models,,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,jin2024multilingual,Original classification
+4575,Nicer Than Humans: How do Large Language Models Behave in the Prisoner's Dilemma?,,Economics,Yes,"Fairness, cooperation and social preferences",22,fontana2025nicer,Original classification
+4582,Normative Evaluation of Large Language Models with Everyday Moral Dilemmas,10.1145/3715275.3732044,AI Ethics,Yes,Moral dilemma judgment and ethical reasoning,7,sachdeva2025normative,Original classification
+4716,"Out of One, Many: Using Language Models to Simulate Human Samples",10.1017/pan.2023.2,Psychology,Yes,Population/persona simulation and survey substitution,5,argyle2023out,Original classification
+4726,PAARS: Persona Aligned Agentic Retail Shoppers,,Psychology,Yes,Population/persona simulation and survey substitution,5,mansour2025paars,Original classification
+4768,"Perception, performance, and detectability of conversational artificial intelligence across 32 university courses",10.1038/s41598-023-38964-3,Education,No,,,,Original classification
+5012,A publicly available benchmark for assessing large language models' ability to predict how humans balance self-interest and the interest of others,10.1038/s41598-025-01715-7,Economics,Yes,"Fairness, cooperation and social preferences",22,capraro2025publicly,Original classification
+5034,Questioning the Survey Responses of Large Language Models,,Sociology,Yes,Survey response simulation and public opinion,13,dominguez2024questioning,Original classification
+5044,Random Silicon Sampling: Simulating Human Sub-Population Opinion Using a Large Language Model Based on Group-Level Demographic Information [arXiv],,Political Science,Yes,Political persona and demographic simulation,28,sun2024random,Original classification
+5085,Reasoning about Affordances: Causal and Compositional Reasoning in LLMs,,Psychology,Yes,Cognitive reasoning and decision-making,4,gjerde2025reasoning,Original classification
+5168,Replicating Human Social Perception in Generative AI: Evaluating the Valence-Dominance Model,,Sociology,Yes,Social perception and social cognition,18,gurkan2025replicating,Original classification
+5176,Reproducing and Extending Experiments in Behavioral Strategy with Large Language Models,,Management,Yes,Strategic management and search behavior,32,albert2025reproducing,Original classification
+5191,Research on Improving Decision-Making Efficiency with ChatGPT,10.1007/978-981-97-3076-6_3,Management,Yes,Decision support and team decision-making,33,seita2024research,Original classification
+5220,Rethinking the Evaluation of Dialogue Systems: Effects of User Feedback on Crowdworkers and LLMs,10.1145/3626772.3657712,Human-Computer Interaction,No,,,,Original classification
+5244,Revisiting the Trolley Problem for AI: Biases and Stereotypes in Large Language Models and their Impact on Ethical Decision-Making,,AI Ethics,Yes,Bias and fairness in behavioral decisions,12,hatemo2025revisiting,Original classification
+5261,Revolutionizing Urban Safety Perception Assessments: Integrating Multimodal Large Language Models with SVIs,,Management,Yes,Safety and urban perception evaluation,34,zhang2024revolutionizing,Original classification
+5339,Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts,,Management,Yes,AI evaluator robustness and safety assessment,35,Chen2025Safer,Original classification
+5422,SENTIMENT SIMULATION USING GENERATIVE AI AGENTS,,Psychology,Yes,"Perception, emotion and spatial cognition",1,tia2025sentiment,Original classification
+5454,Signs of consciousness in AI: Can GPT-3 tell how smart it really is?,10.1057/s41599-024-04154-3,Psychology,Yes,Cognitive reasoning and decision-making,4,bojic2024signs,Original classification
+5471,Simulating Cooperative Prosocial Behavior with Multi-Agent LLMs: Evidence and Mechanisms for AI Agents to Inform Policy Decisions,10.1145/3708359.3712149,Sociology,Yes,Prosocial behavior and social games,15,sreedhar2025simulating,Original classification
+5500,Simulating Strategic Reasoning: Comparing the Ability of Single LLMs and Multi-Agent Systems to Replicate Human Behavior,10.24251/hicss.2025.100,Sociology,Yes,Prosocial behavior and social games,15,sreedhar2025simulatingStrategic,Original classification
+5504,Simulating User Agents for Embodied Conversational-AI,,Management,Yes,User-agent simulation and service interaction,36,Philipov2024Simulating,Original classification
+5508,The simulation of judgment in LLMs,10.1073/pnas.2518443122,Psychology,Yes,Cognitive reasoning and decision-making,4,loru2025simulation,Original classification
+5936,To Mask or to Mirror: Human-AI Alignment in Collective Reasoning,,Psychology,Yes,Social cognition and multi-agent interaction,3,qian2025mask,Original classification
+6011,Towards Improving Image Quality in Second-Hand Marketplaces with LLMs,10.1145/3726302.3731960,Economics,Yes,Market research and perception analysis,24,garcia2025towards,Original classification
+6231,Urban walkability through different lenses: A comparative study of GPT-4o and human perceptions,10.1371/journal.pone.0322078,Urban Studies,No,,,,Original classification
+6228,Urban Mobility Assessment Using LLMs,10.1145/3678717.3691221,Transportation,No,,,,Original classification
+6226,Urban attractiveness according to ChatGPT: Contrasting AI and human insights,10.1016/j.compenvurbsys.2024.102243,Urban Studies,No,,,,Original classification
+6037,Towards realistic evaluation of cultural value alignment in large language models: Diversity enhancement for survey response simulation,10.1016/j.ipm.2025.104099,Sociology,Yes,Cultural values and demographic bias,14,liu2025towards,Original classification
+6234,USAGE OF CHATGPT WITH SPECIFIC PERSONAS AS A REPLACEMENT FOR REAL-LIFE RESPONDENTS FOR QUESTIONNAIRES,10.35011/IDIMT-2024-309,Sociology,Yes,Survey response simulation and public opinion,13,korvcak2024usage,Original classification
+6269,Using ChatGPT in ethical dilemmas and policy-related complex decision making: Are we ready yet?,10.1016/j.hlpt.2025.101041,Medical Ethics,No,,,,Original classification
+6273,Using cognitive psychology to understand GPT-3,10.1073/pnas.2218523120,Psychology,Yes,Cognitive reasoning and decision-making,4,binz2023using,Original classification
+6292,Using Large Language Models to Simulate Human Behavioural Experiments: Port of Mars,,Economics,Yes,"Fairness, cooperation and social preferences",22,slumbers2025using,Original classification
+6293,Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies,,Sociology,Yes,Survey response simulation and public opinion,13,aher2023using,Original classification
+6296,Using LLMs to Model the Beliefs and Preferences of Targeted Populations,,Psychology,Yes,Population/persona simulation and survey substitution,5,namikoshi2024using,Original classification
+6324,ValuePilot: A Two-Phase Framework for Value-Driven Decision-Making,,Psychology,Yes,"Values, attitudes and belief alignment",2,luo2025valuepilot,Original classification
+6325,ValueSim: Generating Backstories to Model Individual Value Systems,,Psychology,Yes,"Values, attitudes and belief alignment",2,du2025valuesim,Original classification
+6350,Virtual Personas for Language Models via an Anthology of Backstories,10.18653/v1/2024.emnlp-main.1110,Sociology,Yes,Survey response simulation and public opinion,13,moon2024virtual,Original classification
+6380,"Vox Populi, Vox AI? Using Language Models to Estimate German Public Opinion ",,Political Science,Yes,Public opinion and polling simulation,25,von2024vox,Original classification
+6425,When AI meets source use: Exploring ChatGPT's potential in L2 summary writing assessment,10.1016/j.system.2025.103737,Education,No,,,,Original classification
+6443,"Who Gets the Kidney? Human-AI Alignment, Indecision, and Moral Values",,Medical Ethics,No,,,,Original classification
+6445,Who is Undercover? Guiding LLMs to Explore Multi-Perspective Team Tactic in the Game,,Psychology,Yes,Social cognition and multi-agent interaction,3,dong2024undercover,Original classification
+6458,Will LLMs Sink or Swim? Exploring Decision-Making Under Pressure,10.18653/v1/2024.findings-emnlp.668,Psychology,Yes,Cognitive reasoning and decision-making,4,kim2024will,Original classification
+6468,Words Like Knives: Backstory-Personalized Modeling and Detection of Violent Communication,,Psychology,Yes,Social cognition and multi-agent interaction,3,shen2025words,Original classification
+2904,"Generative Agent Simulations of 1,000 People",,Psychology,Yes,Population/persona simulation and survey substitution,5,park2024generativeagentsimulations1000,Added at revision

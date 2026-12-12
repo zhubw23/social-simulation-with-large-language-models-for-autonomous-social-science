@@ -1,0 +1,206 @@
+screening_row,endnote_id,title,register_row,assessment_number,xu_download_code,original_register_retained,originally_in_table1,classified,primary_exclusion_reason,basis_for_note
+89,16195,Actions speak louder than words: Agent decisions reveal implicit biases in language models,4,3,1,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+102,9031,Adaptive political surveys and GPT-4: Tackling the cold start problem with simulated user interactions,5,4,1,1,1,1,,
+188,8891,Agentsociety: Large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society,6,5,1,0,0,0,Outside the review scope,Original batch exclusion code and note
+301,8266,AI-Human Hybrids for Marketing Research: Leveraging Large Language Models (LLMs) as Collaborators,,,无全文,0,0,0,Full text unavailable,Original download code and author clarification
+318,11285,"AI, be less ‘stereotypical’: ChatGPT’s speech is conventional but never unique",7,6,1,0,0,0,Outside the review scope,Original batch exclusion code and note
+333,8630,Algorithmic Prompt Generation for Diverse Human-like Teaming and Communication with Large Language Models,8,7,1,1,0,1,,
+359,18116,"Aligning to adults is easy, aligning to children is hard: A study of linguistic alignment in dialogue systems",9,8,1,1,0,1,,
+370,16578,ALYMPICS: LLM Agents meet Game Theory,10,9,1,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+407,18447,Apathetic or Empathetic? Evaluating LLMs’ Emotional Alignments with Humans,12,11,1,1,1,1,,
+465,10477,Approximating Human Strategic Reasoning with LLM-Enhanced Recursive Reasoners Leveraging Multi-agent Hypergames,13,12,1,1,1,1,,
+472,16252,Architectural Ambiance: ChatGPT Versus Human Perception,14,13,1,1,0,1,,
+476,7582,Are Large Language Models Chameleons?,15,14,1,1,1,1,,
+477,8445,Are Large Language Models Consistent over Value-laden Questions?,16,15,1,1,1,1,,
+479,8110,Are Large Language Models More Empathetic than Humans?,17,16,1,1,0,1,,
+483,9762,Are LLMs complicated ethical dilemma analyzers?,18,17,1,1,1,1,,
+485,9479,Are Social Sentiments Inherent in LLMs? An Empirical Study on Extraction of Inter-demographic Sentiments,19,18,1,1,1,1,,
+630,9644,Assessing Collective Reasoning in Multi-Agent LLMs via Hidden Profile Tasks,20,19,1,1,1,1,,
+646,7723,Assessing moral decision making in large language models,21,20,1,0,0,0,Qualitative study,Original batch exclusion code and note
+783,8468,Bayesian statistical modeling with predictors from LLMs,22,21,1,1,1,1,,
+796,8651,Benchmarking llms for political science: A united nations perspective,23,22,1,1,1,1,,
+803,9618,Better aligned with survey respondents or training data? unveiling political leanings of llms on us supreme court cases,24,23,1,1,1,1,,
+813,17856,Beyond demographics: Aligning role-playing LLM-based agents using human belief networks,25,24,1,1,1,1,,
+849,17511,Beyond WEIRD: Can synthetic survey participants substitute for humans in global policy research?,26,25,1,1,1,1,,
+892,17100,Bot Wars Evolved: Orchestrating Competing LLMs in a Counterstrike Against Phone Scams,27,26,1,1,1,1,,
+951,8881,Business Amplification: Managing Innovation through Synthetic Users,,,无全文,0,0,0,Full text unavailable,Original download code and author clarification
+971,18535,Can AI language models replace human participants?,28,27,1,1,1,1,,
+978,9596,Can AI with high reasoning ability replicate human-like decision making in economic experiments?,29,28,1,0,0,0,Qualitative study,Original batch exclusion code and note
+993,9242,Can ChatGPT emulate humans in software engineering surveys?,30,29,1,0,0,0,Qualitative study,Original batch exclusion code and note
+1020,9488,Can Language Models Trained on Written Monologue Learn to Predict Spoken Dialogue?,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+1021,18444,Can large language model agents simulate human trust behavior?,31,30,1,1,1,1,,
+1025,8527,Can Large Language Models Capture Public Opinion about Global Warming? An Empirical Assessment of Algorithmic Fidelity and Bias,32,31,1,1,0,1,,
+1033,17755,Can Large Language Models Serve as Rational Players in Game Theory? A Systematic Analysis,33,32,1,0,0,0,Qualitative study,Original batch exclusion code and note
+1034,8058,Can large language models support health literacy? Examining sociodemographic biases in ChatGPT's representation of HIV knowledge,,,无全文,0,0,0,Full text unavailable,Original download code and author clarification
+1035,9072,Can large language models understand uncommon meanings of common words?,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+1040,9240,Can LLMs Simulate L2-English Dialogue? An Information-Theoretic Analysis of L1-Dependent Biases,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+1041,8867,CAN MACHINES THINK LIKE HUMANS? A BEHAVIORAL EVALUATION OF LLM-AGENTS IN DICTATOR GAMES,34,33,1,1,1,1,,
+1184,9993,ChatGPT vs Social Surveys: Probing the Objective and Subjective Human Society,,,无全文,0,0,0,Full text unavailable,Original download code and author clarification
+1249,9498,"A Challenging, Dynamic, Complementary, Multilingual Benchmark and Underlying Flexible Framework for LLMs as Multi-Action Agents",35,34,1,1,0,1,,
+1270,8083,A closer look at how large language models “trust” humans: patterns and biases,2,1,1,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+1289,18120,CogBench: a large language model walks into a psychology lab,36,35,1,1,1,1,,
+1356,9074,Comparing AI and human decision-making mechanisms in daily collaborative experiments,37,36,1,1,0,1,,
+1361,16491,Comparing ChatGPT with human perceptions of illusory faces,38,37,1,1,1,1,,
+1366,9602,Comparing Exploration–Exploitation Strategies of LLMs and Humans: Insights from Standard Multi-armed Bandit Experiments,39,38,1,1,1,1,,
+1374,9666,Comparing Perceptual Judgments in Large Multimodal Models and Humans,40,39,1,1,1,1,,
+1472,8625,The Convergent Ethics of AI? Analyzing Moral Foundation Priorities in Large Language Models with a Multi-Framework Approach,77,76,1,0,0,0,Qualitative study,Original batch exclusion code and note
+1507,8385,Correcting Systematic Bias in LLM-Generated Dialogues Using Big Five Personality Traits,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+1541,17312,Critical analysis of the use of data generated by large language models in the social sciences,,,非英文,0,0,0,Non-English publication,Original download code
+1547,9695,A Cross-Cultural Comparison of LLM-based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies,3,2,1,1,1,1,,
+1565,7488,Cultural Bias and Cultural Alignment of Large Language Models,41,40,1,1,1,1,,
+1643,18448,Decision-Making Behavior Evaluation Framework for LLMs under Uncertain Context,42,41,1,1,1,1,,
+1685,9052,Demonstrations of the Potential of AI-based Political Issue Polling,43,42,1,1,1,1,,
+1715,8401,Designing AI-Agents with Personalities: A Psychometric Approach,44,43,1,1,1,1,,
+1844,7818,Diminished Diversity-of-Thought in a Standard Large Language Model,45,44,1,1,1,1,,
+1866,8469,Distributive Fairness in Large Language Models: Evaluating Alignment with Human Values,46,45,1,1,1,1,,
+1881,18112,Do large language models and humans have similar behaviors in causal inference with script knowledge?,47,46,1,0,0,0,Outside the review scope,Original batch exclusion code and note
+1882,8271,Do Large Language Models Reason Causally Like Us? Even Better?,48,47,1,1,1,1,,
+1883,18114,Do large language models resemble humans in language use?,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+1885,8101,Do LLM Personas Dream of Bull Markets? Comparing Human and AI Investment Strategies Through the Lens of the Five-Factor Model,49,48,1,1,1,1,,
+1886,10158,Do LLMs exhibit human-like response biases? A case study in survey design,50,49,1,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+1888,17053,DO LLMS HAVE CONSISTENT VALUES?,51,50,1,1,1,1,,
+1896,9388,Does GPT-4 surpass human performance in linguistic pragmatics?,52,51,1,1,0,1,,
+2001,10052,Effects of Language- and Culture-Specific Prompting on ChatGPT,53,52,1,1,1,1,,
+2027,17514,Embedded values-like shape ethical reasoning of large language models on primary care ethical dilemmas,54,53,1,1,1,1,,
+2044,8283,The Emergence of Economic Rationality of GPT,78,77,1,0,0,0,No comparable human benchmark or usable numerical results,Batch and consolidated records. Reason confirmed by Zhu on 11 December 2026.
+2065,7929,Empirically evaluating commonsense intelligence in large language models with large-scale human judgments,55,54,1,1,1,1,,
+2205,8907,Enhancing Task-Oriented Dialogue Systems through Synchronous Multi-Party Interaction and Multi-Group Virtual Simulation,56,55,1,1,0,1,,
+2237,16013,Epitome: An Innovative Tool Platform Connecting AI and Psychological Research,,,非英文,0,0,0,Non-English publication,Original download code
+2305,7499,Evaluating Cyber Security Dashboards for Smart Cities and Buildings: Enhancing User Modeling with LLMs,57,56,1,0,0,0,Qualitative study,Original batch exclusion code and note
+2325,18249,Evaluating Large Language Models as Generative User Simulators for Conversational Recommendation,58,57,1,1,0,1,,
+2342,7951,Can Large Language Models Simulate Human Responses? A Case Study of Stated Preference Experiments in the Context of Heating-related Choices,59,58,1,1,1,1,,
+2355,7757,Evaluating the ability of large language models to emulate personality,60,59,1,1,1,1,,
+2356,7859,Evaluating the ability of large Language models to predict human social decisions,61,60,1,1,1,1,,
+2371,9204,Evaluating the Bias in LLMs for Surveying Opinion and Decision Making in Healthcare,62,61,1,1,1,1,,
+2382,17450,Evaluating the Efficacy of LLMs to Emulate Realistic Human Personalities,63,62,1,1,1,1,,
+2445,8428,Evidence of conceptual mastery in the application of rules by Large Language Models,64,63,1,1,1,1,,
+2462,17046,Examining the Alignment of Large Language Models through Representative Heuristics: The Case of Political Stereotypes,65,64,1,1,1,1,,
+2464,7574,Examining the Feasibility of Large Language Models as Survey Respondents,66,65,1,1,1,1,,
+2474,9541,An Experimental Study of Competitive Market Behavior Through LLMs,11,10,1,1,1,1,,
+2476,16062,Experimenting on AI can (sometimes) teach us about ourselves,,,无全文,0,0,0,Full text unavailable,Original download code and author clarification
+2524,10745,Exploring AI Bots as Simulators in Human Subject Research: A Novel Approach to Ethical and Efficient Experimentation in Engineering Education Research,67,66,1,0,0,0,Qualitative study,Original batch exclusion code and note
+2528,18467,Exploring AI-Generated English Relative Clauses in Comparison to Human Production,,,0,0,0,0,Did not meet the inclusion criteria,"Original numeric code, interpreted by author"
+2544,8015,Exploring Cultural Variations in Moral Judgments with Large Language Models,68,67,1,1,1,1,,
+2578,9035,Exploring Persona-Dependent LLM Alignment for the Moral Machine Experiment,69,68,1,1,1,1,,
+2625,7704,Exploring the potential and limitations of large language models as virtual respondents for social science research,70,69,1,1,1,1,,
+2708,11304,Fine-Tuning Language Models for Ethical Ambiguity: A Comparative Study of Alignment with Human Responses,71,70,1,1,1,1,,
+2769,9614,Free Lunch for User Experience: Crowdsourcing Agents for Scalable User Studies,72,71,1,1,0,1,,
+2828,16112,From Synthetic to Human: The Gap Between AI-Predicted and Actual Pro-Environmental Behavior Change After Chatbot Persuasion,73,72,1,1,0,1,,
+2837,7775,Can LLMs Capture Human Preferences?,74,73,1,0,0,0,Qualitative study,Original batch exclusion code and note
+2838,7666,Determining the Validity of Large Language Models for Automated Perceptual Analysis,75,74,1,1,1,1,,
+2863,16231,Game-theory behaviour of large language models: The case of Keynesian beauty contests,76,75,1,1,1,1,,
+2904,9279,"Generative Agent Simulations of 1,000 People",,,,0,0,1,,Practice workbook and author clarification
+2961,7543,Generative AI Meets Open-Ended Survey Responses: Research Participant Use of AI and Homogenization,,,,0,0,0,Did not meet the inclusion criteria,Practice workbook and author clarification
+3013,15808,Generative artificial intelligence perspectives on typical landscape types: Can ChatGPT compete with human insight?,79,78,,1,1,1,,
+3058,9981,Giving AI Personalities Leads to More Human-Like Reasoning,80,79,,1,1,1,,
+3073,8553,"The Good, the Bad, and the Hulk-like GPT: Analyzing Emotional Decisions of Large Language Models in Cooperation and Bargaining Games",81,80,,1,1,1,,
+3080,8511,GPT-3.5 altruistic advice is sensitive to reciprocal concerns but not to strategic risk,82,81,,0,0,0,Qualitative study,Original batch exclusion code and note
+3164,8736,Helmsman of the Masses? Evaluate the Opinion Leadership of Large Language Models in the Werewolf Game,83,82,,1,1,1,,
+3176,8213,Hierarchical Organization Simulacra in the Investment Sector,84,83,,1,1,1,,
+3180,8716,Higher-Order Binding of Language Model Virtual Personas: a Study on Approximating Political Partisan Misperceptions,85,84,,1,1,1,,
+3210,9282,How Inclusively do LMs Perceive Social and Moral Norms?,86,85,,1,1,1,,
+3216,10616,How much of a pluralist is ChatGPT? A comparative study of value pluralism in generative AI chatbots,87,86,,1,1,1,,
+3223,17860,How Personality Traits Influence Negotiation Outcomes? A Simulation based on Large Language Models,88,87,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+3237,10617,How would AI define neighborhood boundaries? A comparison with human-crowdsourced data,89,,,0,0,0,Access or download problem,Original register note
+3244,10788,Human Misperception of Generative-AI Alignment: A Laboratory Experiment,90,88,,1,1,1,,
+3247,10019,Human vs. Machine: Behavioral Differences between Expert Humans and Language Models in Wargame Simulations,91,89,,1,1,1,,
+3262,10367,Human-level play in the game of Diplomacy by combining language models with strategic reasoning,92,,,0,0,0,Publication year,Original register note
+3274,18599,Humans and language models diverge when predicting repeating text,93,90,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+3276,7947,HumanSim: Human-Like Multi-agent Novel Driving Simulation for Corner Case Generation,94,91,,0,0,0,Outside the review scope,Original batch exclusion code and note
+3319,10770,Identifying depression and its determinants upon initiating treatment: ChatGPT versus primary care physicians,95,92,,1,0,1,,
+3378,16088,Impersonating the Crowd: Evaluating LLMs' Ability to Replicate Human Judgment in Misinformation Assessment,96,93,,1,0,1,,
+3425,18964,Increasing alignment of large language models with language processing in the human brain,97,94,,0,0,0,Outside the review scope,Original batch exclusion code and note
+3665,15775,Judgments of learning distinguish humans from large language models in predicting memory,98,95,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+3669,8746,Just Like Me: The Role of Opinions and Personal Experiences in The Perception of Explanations in Subjective Decision-Making,99,96,,0,0,0,Qualitative study,Original batch exclusion code and note
+3715,7777,Language Agents as Digital Representatives in Collective Decision-Making,100,97,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+3719,16157,Language in vivo vs. in silico: Size matters but Larger Language Models still do not comprehend language on a par with humans due to impenetrable semantic reference,101,98,,0,0,0,Outside the review scope,Original batch exclusion code and note
+3726,17028,LANGUAGE MODEL ALIGNMENT IN MULTILINGUAL TROLLEY PROBLEMS,102,99,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+3768,7556,A large language model-based agent for wayfinding: simulation of spatial perception and memory,103,100,,1,1,1,,
+3788,18270,Large Language Models and the Wisdom of Small Crowds,104,101,,1,1,1,,
+3806,8787,Large Language Models Assume People are More Rational than We Really are,105,102,,1,1,1,,
+3811,17402,Large language models can outperform humans in social situational judgments,106,103,,1,1,1,,
+3812,7991,Large language models cannot replace human participants because they cannot portray identity groups ,107,,,0,0,0,Access or download problem,Original register note
+3855,17415,Large language models predict human sensory judgments across six modalities,108,104,,0,0,0,Outside the review scope,Original batch exclusion code and note
+3856,7516,Large language models show amplified cognitive biases in moral decision-making,109,105,,0,0,0,Qualitative study,Original batch exclusion code and note
+3884,8622,Large-scale moral machine experiment on large language models,110,106,,0,0,0,Qualitative study,Original batch exclusion code and note
+4005,9855,Limited Ability of LLMs to Simulate Human Psychological Behaviours: a Psychometric Analysis,111,107,,0,0,0,Qualitative study,Original batch exclusion code and note
+4021,11242,LLM Agents Are Hypersensitive to Nudges,112,108,,1,1,1,,
+4022,9327,LLM Agents Display Human Biases but Exhibit Distinct Learning Patterns,113,109,,1,1,1,,
+4039,9977,LLM Generated Persona is a Promise with a Catch,114,110,,1,1,1,,
+4044,9231,LLM Voting: Human Choices and AI Collective Decision Making ,115,111,,1,1,1,,
+4128,8443,Long-Horizon Dialogue Understanding for Role Identification in the Game of Avalon with Large Language Models,116,112,,1,1,1,,
+4147,9184,Machine Bias. How Do Generative Language Models Answer Opinion Polls?,117,113,,1,1,1,,
+4195,8828,Market research and knowledge using Generative AI: the power of Large Language Models,118,114,,1,1,1,,
+4197,18439,MARPLE: A Benchmark for Long-Horizon Inference,119,115,,1,1,1,,
+4201,16353,Matching GPT-simulated Populations with Real Ones in Psychological Studies - The Case of the EPQR-A Personality Test,120,116,,1,1,1,,
+4265,9936,MetaMind: Modeling Human Social Thoughts with Metacognitive Multi-Agent Systems,121,117,,1,1,1,,
+4349,9321,MiniFed : Integrating LLM-based Agentic-Workflow for Simulating FOMC Meeting,122,118,,1,1,1,,
+4412,9009,The Moral Alignment of Large Language Models,123,119,,1,1,1,,
+4414,7812,The moral machine experiment on large language models,124,120,,1,1,1,,
+4480,9550,Multilingual Trolley Problems for Language Models,125,121,,1,1,1,,
+4575,7988,Nicer Than Humans: How do Large Language Models Behave in the Prisoner's Dilemma?,126,122,,1,1,1,,
+4582,16197,Normative Evaluation of Large Language Models with Everyday Moral Dilemmas,127,123,,1,1,1,,
+4716,18527,"Out of One, Many: Using Language Models to Simulate Human Samples",128,124,,1,1,1,,
+4726,10483,PAARS: Persona Aligned Agentic Retail Shoppers,129,125,,1,1,1,,
+4765,10986,Perception of psychological recommendations generated by neural networks by student youth (using ChatGPT as an example),130,,,0,0,0,Book format,Original register note
+4768,10141,"Perception, performance, and detectability of conversational artificial intelligence across 32 university courses",131,126,,1,0,1,,
+4944,16919,ProductiveMath: A Generative-AI-Powered App to Support Productive Failure Teaching,132,127,,0,0,0,Access or download problem,Original batch exclusion code and note
+5012,7493,A publicly available benchmark for assessing large language models' ability to predict how humans balance self-interest and the interest of others,133,128,,1,1,1,,
+5034,18441,Questioning the Survey Responses of Large Language Models,134,129,,1,1,1,,
+5044,8465,Random Silicon Sampling: Simulating Human Sub-Population Opinion Using a Large Language Model Based on Group-Level Demographic Information [arXiv],135,130,,1,1,1,,
+5085,8879,Reasoning about Affordances: Causal and Compositional Reasoning in LLMs,136,131,,1,1,1,,
+5168,10584,Replicating Human Social Perception in Generative AI: Evaluating the Valence-Dominance Model,137,132,,1,1,1,,
+5176,7959,Reproducing and Extending Experiments in Behavioral Strategy with Large Language Models,138,133,,1,1,1,,
+5191,10541,Research on Improving Decision-Making Efficiency with ChatGPT,139,134,,1,1,1,,
+5220,8395,Rethinking the Evaluation of Dialogue Systems: Effects of User Feedback on Crowdworkers and LLMs,140,135,,1,0,1,,
+5244,16272,Revisiting the Trolley Problem for AI: Biases and Stereotypes in Large Language Models and their Impact on Ethical Decision-Making,141,136,,1,1,1,,
+5261,8291,Revolutionizing Urban Safety Perception Assessments: Integrating Multimodal Large Language Models with Street View Images,142,137,,1,1,1,,
+5271,16955,The Rise of Artificial Intelligence in the Film Industry - A Study on Story-Writing AI Applications,143,,,0,0,0,Access or download problem,Original register note
+5339,8362,Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts,144,138,,1,1,1,,
+5422,10270,Sentiment Simulation using Generative AI Agents,145,139,,1,1,1,,
+5454,17395,Signs of consciousness in AI: Can GPT-3 tell how smart it really is?,146,140,,1,1,1,,
+5471,16419,Simulating Cooperative Prosocial Behavior with Multi-Agent LLMs: Evidence and Mechanisms for AI Agents to Inform Policy Decisions,147,141,,1,1,1,,
+5485,8146,Simulating Life: The Application of Generative Agents in Virtual Environments,148,,,0,0,0,Access or download problem,Original register note
+5500,17231,Simulating Strategic Reasoning: Comparing the Ability of Single LLMs and Multi-Agent Systems to Replicate Human Behavior,149,142,,1,1,1,,
+5504,10041,Simulating User Agents for Embodied Conversational-AI,150,143,,1,1,1,,
+5508,15883,The simulation of judgment in LLMs,151,144,,1,1,1,,
+5607,16316,Static network structure cannot stabilize cooperation among large language model agents,152,145,,0,0,0,Qualitative study,Original batch exclusion code and note
+5634,17048,STRATEGIST: SELF-IMPROVEMENT OF LLM DECISION MAKING VIA BI-LEVEL TREE SEARCH,153,146,,0,0,0,Outside the review scope,Original batch exclusion code and note
+5759,7978,A Survey on Human-Centric LLMs,154,147,,0,0,0,Outside the review scope,Original batch exclusion code and note
+5813,9399,"Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future of Edemorcacy",155,148,,0,0,0,Qualitative study,Original batch exclusion code and note
+5819,7938,Synthetic Replacements for Human Survey Data? The Perils of Large Language Models,156,149,,0,0,0,Qualitative study,Original batch exclusion code and note
+5841,8191,Systematic Evaluation of LLM-as-a-Judge in LLM Alignment Tasks: Explainable Metrics and Diverse Prompt Templates,157,150,,0,0,0,Outside the review scope,Original batch exclusion code and note
+5853,16204,Take caution in using LLMs as human surrogates,158,151,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+5873,8137,Teaching AI to Handle Exceptions: Supervised Fine-Tuning with Human-Aligned Judgment,159,152,,0,0,0,No comparable human benchmark or usable numerical results,Original batch exclusion code and note
+5916,11700,"This Has Been Written by a Bot"": A Bot Detection Study of the SubsimulatorGPT2 Subreddit""",160,153,,0,0,0,Outside the review scope,Original batch exclusion code and note
+5936,9369,To Mask or to Mirror: Human-AI Alignment in Collective Reasoning,161,154,,1,1,1,,
+5976,9151,Towards a Knowledge Management Framework for LLM-Generated Personas in Collaborative Systems,162,,,0,0,0,Access or download problem,Original register note
+6011,16106,Towards Improving Image Quality in Second-Hand Marketplaces with LLMs,163,155,,1,1,1,,
+6037,16126,Towards realistic evaluation of cultural value alignment in large language models: Diversity enhancement for survey response simulation,164,156,,1,1,1,,
+6130,10022,Turing Representational Similarity Analysis (RSA): A Flexible Method for Measuring Alignment Between Human and Artificial Intelligence,165,157,,0,0,0,Outside the review scope,Original batch exclusion code and note
+6156,9758,Under the Surface: Tracking the Artifactuality of LLM-Generated Data [arXiv],166,158,,0,0,0,Outside the review scope,Original batch exclusion code and note
+6208,9815,Unveiling Assumptions: Exploring the Decisions of AI Chatbots and Human Testers,167,159,,0,0,0,Qualitative study,Original batch exclusion code and note
+6226,10234,Urban attractiveness according to ChatGPT: Contrasting AI and human insights,168,160,,1,0,1,,
+6228,17447,Urban Mobility Assessment Using LLMs,169,161,,1,0,1,,
+6229,7873,Urban safety perception assessments via integrating multimodal large language models with street view images,170,,,0,0,0,Duplicate,Original register note
+6231,16401,Urban walkability through different lenses: A comparative study of GPT-4o and human perceptions,171,162,,1,0,1,,
+6234,18162,USAGE OF CHATGPT WITH SPECIFIC PERSONAS AS A REPLACEMENT FOR REAL-LIFE RESPONDENTS FOR QUESTIONNAIRES,172,163,,1,1,1,,
+6269,10888,Using ChatGPT in ethical dilemmas and policy-related complex decision making: Are we ready yet?,173,164,,1,0,1,,
+6273,7601,Using cognitive psychology to understand GPT-3,174,165,,1,1,1,,
+6292,7491,Using Large Language Models to Simulate Human Behavioural Experiments: Port of Mars,175,166,,1,1,1,,
+6293,18694,Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies,176,167,,1,1,1,,
+6296,9281,Using LLMs to Model the Beliefs and Preferences of Targeted Populations,177,168,,1,1,1,,
+6313,7736,Utilizing large language models to simulate parking search,178,169,,0,0,0,Outside the review scope,Original batch exclusion code and note
+6324,10979,ValuePilot: A Two-Phase Framework for Value-Driven Decision-Making,179,170,,1,1,1,,
+6325,8340,ValueSim: Generating Backstories to Model Individual Value Systems,180,171,,1,1,1,,
+6350,17846,Virtual Personas for Language Models via an Anthology of Backstories,181,172,,1,1,1,,
+6360,9372,Vision-Integrated LLMs for Autonomous Driving Assistance : Human Performance Comparison and Trust Evaluation,182,173,,0,0,0,Outside the review scope,Original batch exclusion code and note
+6380,10084,"Vox Populi, Vox AI? Using Language Models to Estimate German Public Opinion",183,174,,1,1,1,,
+6414,17759,What Should a Robot Do? Comparing Human and Large Language Model Recommendations for Robot Deception,184,175,,0,0,0,Qualitative study,Original batch exclusion code and note
+6421,16189,When AI “possesses” personality: Roles of good and evil personalities influence moral judgment in large language models,185,,,0,0,0,Chinese-language publication,Original register note
+6425,10786,When AI meets source use: Exploring ChatGPT's potential in L2 summary writing assessment,186,176,,1,0,1,,
+6443,8276,"Who Gets the Kidney? Human-AI Alignment, Indecision, and Moral Values",187,177,,1,0,1,,
+6445,8981,Who is Undercover? Guiding LLMs to Explore Multi-Perspective Team Tactic in the Game,188,178,,1,1,1,,
+6458,17868,Will LLMs Sink or Swim? Exploring Decision-Making Under Pressure,189,179,,1,1,1,,
+6468,9843,Words Like Knives: Backstory-Personalized Modeling and Detection of Violent Communication,190,180,,1,1,1,,
+6501,9508,Αn AI-driven approach to assess sentiments and interpret context in a critical mineral supply chain,191,181,,0,0,0,Outside the review scope,Assignment and batch records. Reason confirmed by Zhu on 11 December 2026.

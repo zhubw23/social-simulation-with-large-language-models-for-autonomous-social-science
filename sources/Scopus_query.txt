@@ -1,0 +1,15 @@
+Scopus
+Search date and local time (UTC+8)
+2025-10-23  15:00–16:00
+
+Article title, abstract and keywords. Publication years 2022 through 2025.
+
+Author-supplied Boolean terms
+("Large Language Model*" OR LLM* OR "Generative AI" OR "AI agent*" OR ChatGPT OR GPT*)
+AND ("human behavio?r*" OR "social experiment*" OR "behavio?ral experiment*" OR "decision-making" OR "economic game*" OR survey* OR dialogue*)
+AND (simulat* OR replicat* OR substitut* OR proxy OR replac* OR align* OR equivalen* OR "behavio?r model*" OR "virtual agent*")
+
+Reconstructed field syntax
+TITLE-ABS-KEY(("Large Language Model*" OR LLM* OR "Generative AI" OR "AI agent*" OR ChatGPT OR GPT*)
+AND ("human behavio?r*" OR "social experiment*" OR "behavio?ral experiment*" OR "decision-making" OR "economic game*" OR survey* OR dialogue*)
+AND (simulat* OR replicat* OR substitut* OR proxy OR replac* OR align* OR equivalen* OR "behavio?r model*" OR "virtual agent*")) AND PUBYEAR > 2021 AND PUBYEAR < 2026

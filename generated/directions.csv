@@ -1,0 +1,37 @@
+table1_row,domain,research_direction,publications
+1,Psychology,"Perception, emotion and spatial cognition",6
+2,Psychology,"Values, attitudes and belief alignment",5
+3,Psychology,Social cognition and multi-agent interaction,6
+4,Psychology,Cognitive reasoning and decision-making,13
+5,Psychology,Population/persona simulation and survey substitution,8
+6,Psychology,Personality and individual differences,4
+7,AI Ethics,Moral dilemma judgment and ethical reasoning,7
+8,AI Ethics,Cultural and normative value alignment,3
+9,AI Ethics,Healthcare and clinical ethical decisions,2
+10,AI Ethics,Survey/respondent simulation and opinion bias,2
+11,AI Ethics,Alignment interventions and model adaptation,2
+12,AI Ethics,Bias and fairness in behavioral decisions,2
+13,Sociology,Survey response simulation and public opinion,5
+14,Sociology,Cultural values and demographic bias,3
+15,Sociology,Prosocial behavior and social games,4
+16,Sociology,Commonsense and social knowledge,1
+17,Sociology,Multi-agent social reasoning and group dynamics,1
+18,Sociology,Social perception and social cognition,3
+19,Economics,Market and consumer behavior simulation,2
+20,Economics,Strategic games and bargaining,3
+21,Economics,"Risk, choice and behavioral economics",2
+22,Economics,"Fairness, cooperation and social preferences",4
+23,Economics,Investment and financial decision-making,2
+24,Economics,Market research and perception analysis,3
+25,Political Science,Public opinion and polling simulation,5
+26,Political Science,International relations and security simulation,2
+27,Political Science,"Ideology, stereotypes and partisan perception",3
+28,Political Science,Political persona and demographic simulation,2
+29,Political Science,Voting and collective decision-making,1
+30,Political Science,Policy and institutional process simulation,1
+31,Management,Simulated phone scam-baiting dialogues,1
+32,Management,Strategic management and search behavior,1
+33,Management,Decision support and team decision-making,1
+34,Management,Safety and urban perception evaluation,1
+35,Management,AI evaluator robustness and safety assessment,1
+36,Management,User-agent simulation and service interaction,1
